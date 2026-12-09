@@ -56,7 +56,7 @@ function cadastrarProduto(id, nome, quantidade) {
 while (true) {
     console.log("\nCADASTRO DE PRODUTO");
     const id = Number(input("ID: (0 para sair)"));
-if (id === 0) {
+if (id === 0)    {
     console.log("Cadastro encerrado. Os dados estao salvos em produtos.json;");
     break; 
     }
